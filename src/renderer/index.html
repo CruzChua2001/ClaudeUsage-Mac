@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Usage</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Claude Code Usage</h1>
+
+  <div class="hero">
+    <span id="countdown" class="countdown">—</span>
+    <span id="countdown-sub" class="countdown-sub">Loading…</span>
+  </div>
+
+  <div class="info-row reset-row" id="reset-row"></div>
+  <div class="info-row" id="elapsed-row"></div>
+  <div class="tokens-row" id="tokens-row"></div>
+
+  <button class="btn-refresh" id="btn-refresh"><span class="refresh-icon">&#8635;</span> Refresh</button>
+  <button class="btn-quit" id="btn-quit">Quit App</button>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

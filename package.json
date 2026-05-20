@@ -1,0 +1,25 @@
+{
+  "name": "claudeusage",
+  "version": "1.0.0",
+  "description": "macOS menu bar app showing Claude Code 5-hour usage window",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && mkdir -p dist/renderer && cp src/renderer/index.html dist/renderer/ && cp src/renderer/styles.css dist/renderer/",
+    "start": "npm run build && electron dist/main.js",
+    "dev": "npm run build && electron dist/main.js",
+    "dist": "npm run build && electron-builder --mac dmg"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "menubar": "^9.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "electron": "^42.2.0",
+    "electron-builder": "^26.8.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
+}

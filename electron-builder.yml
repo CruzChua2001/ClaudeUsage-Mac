@@ -1,0 +1,13 @@
+appId: com.cruzchua.claudeusage
+productName: ClaudeUsage
+directories:
+  output: release
+files:
+  - dist/**/*
+  - assets/**/*
+  - node_modules/**/*
+  - package.json
+mac:
+  target: dmg
+  icon: assets/tray-icon.png
+  category: public.app-category.developer-tools
