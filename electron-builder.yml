@@ -9,5 +9,6 @@ files:
   - package.json
 mac:
   target: dmg
-  icon: assets/tray-icon.png
+  icon: assets/app-icon.png
   category: public.app-category.developer-tools
+  identity: null
