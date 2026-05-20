@@ -13,8 +13,9 @@ interface RawUsage {
 interface RawRecord {
   type?: string;
   timestamp?: string;
+  model?: string;
   usage?: RawUsage;
-  message?: { usage?: RawUsage };
+  message?: { model?: string; usage?: RawUsage };
 }
 
 export async function parseJsonl(file: string): Promise<UsageEvent[]> {
@@ -39,8 +40,11 @@ export async function parseJsonl(file: string): Promise<UsageEvent[]> {
       record.usage ?? record.message?.usage;
     if (!usage) continue;
 
+    const model = record.message?.model ?? record.model ?? 'unknown';
+
     events.push({
       timestamp: ts,
+      model,
       inputTokens: usage.input_tokens ?? 0,
       outputTokens: usage.output_tokens ?? 0,
       cacheCreate: usage.cache_creation_input_tokens ?? 0,

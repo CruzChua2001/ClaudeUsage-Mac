@@ -12,6 +12,7 @@ type UsageStats =
       remainingMs: number;
       resetAt: number;
       tokensInWindow: number;
+      weightedTokens: number;
       eventsInWindow: number;
       sourceFileCount: number;
     }

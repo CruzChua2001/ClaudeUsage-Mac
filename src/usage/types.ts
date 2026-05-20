@@ -1,5 +1,6 @@
 export interface UsageEvent {
   timestamp: number; // ms since epoch
+  model: string;     // e.g. "claude-opus-4-7", "claude-sonnet-4-6", "claude-haiku-4-5"
   inputTokens: number;
   outputTokens: number;
   cacheCreate: number;
@@ -16,6 +17,7 @@ export type UsageStats =
       remainingMs: number;
       resetAt: number;
       tokensInWindow: number;
+      weightedTokens: number;
       eventsInWindow: number;
       sourceFileCount: number;
     }
